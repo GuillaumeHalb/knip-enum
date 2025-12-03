@@ -1,0 +1,24 @@
+{
+  "name": "@org/microservice1-dtos",
+  "version": "0.0.0",
+  "private": true,
+  "license": "ISC",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "scripts": {
+    "build": "rm -rf dist && tsc -p .",
+    "dev": "tsc -w",
+    "eslint": "eslint --ext ts --max-warnings 0 src",
+    "format": "yarn run prettier:fix && yarn run lint:fix",
+    "lint": "npx eslint src",
+    "lint:fix": "yarn run lint --fix",
+    "prettier": "npx prettier src --check",
+    "prettier:fix": "yarn run prettier --write"
+  },
+  "dependencies": {
+    "typescript": "^5.7.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.4"
+  }
+}

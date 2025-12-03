@@ -1,0 +1,10 @@
+dist
+node_modules
+data
+.DS_STORE
+tsconfig.tsbuildinfo
+.next
+.env
+.env.local
+.yarn
+exports
